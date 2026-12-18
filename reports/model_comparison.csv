@@ -1,0 +1,4 @@
+model,task,accuracy,precision_weighted,recall_weighted,f1_weighted,false_positive_rate,detection_latency_ms_per_flow
+random_forest,Multi-Class + Binary,0.992,0.9923,0.992,0.992,0.0247,0.0073
+xgboost,Multi-Class + Binary,0.9936,0.9938,0.9936,0.9936,0.0203,0.00676
+isolation_forest,Binary Anomaly Detection,0.3715,0.9393,0.2121,0.346,0.0498,0.01581

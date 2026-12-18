@@ -1,0 +1,491 @@
+{
+  "models": [
+    {
+      "model": "random_forest",
+      "task": "Multi-Class + Binary",
+      "accuracy": 0.992,
+      "precision_weighted": 0.9923,
+      "recall_weighted": 0.992,
+      "f1_weighted": 0.992,
+      "false_positive_rate": 0.0247,
+      "detection_latency_ms_per_flow": 0.0073,
+      "total_inference_ms": 99.77,
+      "confusion_matrix": [
+        [
+          2881,
+          45,
+          0,
+          0,
+          8,
+          0,
+          2,
+          18
+        ],
+        [
+          2,
+          387,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          2,
+          0,
+          1814,
+          0,
+          0,
+          0,
+          0,
+          1
+        ],
+        [
+          2,
+          0,
+          0,
+          2998,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          14,
+          0,
+          0,
+          0,
+          2321,
+          0,
+          0,
+          7
+        ],
+        [
+          2,
+          0,
+          0,
+          0,
+          0,
+          5,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          2749,
+          0
+        ],
+        [
+          6,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          411
+        ]
+      ],
+      "labels": [
+        "BENIGN",
+        "Botnet",
+        "Brute Force",
+        "DDoS",
+        "DoS",
+        "Infiltration",
+        "PortScan",
+        "Web Attacks"
+      ],
+      "classification_report": {
+        "BENIGN": {
+          "precision": 0.9903746992093503,
+          "recall": 0.9752877454299256,
+          "f1-score": 0.9827733242367389,
+          "support": 2954.0
+        },
+        "Botnet": {
+          "precision": 0.8958333333333334,
+          "recall": 0.9948586118251928,
+          "f1-score": 0.9427527405602923,
+          "support": 389.0
+        },
+        "Brute Force": {
+          "precision": 1.0,
+          "recall": 0.9983489268024216,
+          "f1-score": 0.999173781327458,
+          "support": 1817.0
+        },
+        "DDoS": {
+          "precision": 1.0,
+          "recall": 0.9993333333333333,
+          "f1-score": 0.9996665555185061,
+          "support": 3000.0
+        },
+        "DoS": {
+          "precision": 0.996137339055794,
+          "recall": 0.9910333048676345,
+          "f1-score": 0.9935787671232876,
+          "support": 2342.0
+        },
+        "Infiltration": {
+          "precision": 1.0,
+          "recall": 0.7142857142857143,
+          "f1-score": 0.8333333333333334,
+          "support": 7.0
+        },
+        "PortScan": {
+          "precision": 0.9992729916394039,
+          "recall": 1.0,
+          "f1-score": 0.9996363636363637,
+          "support": 2749.0
+        },
+        "Web Attacks": {
+          "precision": 0.9405034324942791,
+          "recall": 0.9832535885167464,
+          "f1-score": 0.9614035087719298,
+          "support": 418.0
+        },
+        "accuracy": 0.9919567124890318,
+        "macro avg": {
+          "precision": 0.97776522446652,
+          "recall": 0.9570501531326211,
+          "f1-score": 0.9640397968134887,
+          "support": 13676.0
+        },
+        "weighted avg": {
+          "precision": 0.9923319366042035,
+          "recall": 0.9919567124890318,
+          "f1-score": 0.9920300876966872,
+          "support": 13676.0
+        }
+      }
+    },
+    {
+      "model": "xgboost",
+      "task": "Multi-Class + Binary",
+      "accuracy": 0.9936,
+      "precision_weighted": 0.9938,
+      "recall_weighted": 0.9936,
+      "f1_weighted": 0.9936,
+      "false_positive_rate": 0.0203,
+      "detection_latency_ms_per_flow": 0.00676,
+      "total_inference_ms": 92.514,
+      "confusion_matrix": [
+        [
+          2894,
+          26,
+          0,
+          0,
+          12,
+          0,
+          2,
+          20
+        ],
+        [
+          4,
+          385,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          2,
+          0,
+          1814,
+          0,
+          0,
+          0,
+          0,
+          1
+        ],
+        [
+          2,
+          0,
+          0,
+          2998,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          6,
+          0,
+          0,
+          0,
+          2328,
+          0,
+          0,
+          8
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          7,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          2749,
+          0
+        ],
+        [
+          3,
+          0,
+          0,
+          0,
+          2,
+          0,
+          0,
+          413
+        ]
+      ],
+      "labels": [
+        "BENIGN",
+        "Botnet",
+        "Brute Force",
+        "DDoS",
+        "DoS",
+        "Infiltration",
+        "PortScan",
+        "Web Attacks"
+      ],
+      "classification_report": {
+        "BENIGN": {
+          "precision": 0.9941600824458949,
+          "recall": 0.97968855788761,
+          "f1-score": 0.9868712702472293,
+          "support": 2954.0
+        },
+        "Botnet": {
+          "precision": 0.9367396593673966,
+          "recall": 0.9897172236503856,
+          "f1-score": 0.9625,
+          "support": 389.0
+        },
+        "Brute Force": {
+          "precision": 1.0,
+          "recall": 0.9983489268024216,
+          "f1-score": 0.999173781327458,
+          "support": 1817.0
+        },
+        "DDoS": {
+          "precision": 1.0,
+          "recall": 0.9993333333333333,
+          "f1-score": 0.9996665555185061,
+          "support": 3000.0
+        },
+        "DoS": {
+          "precision": 0.9940222032450897,
+          "recall": 0.9940222032450897,
+          "f1-score": 0.9940222032450897,
+          "support": 2342.0
+        },
+        "Infiltration": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1-score": 1.0,
+          "support": 7.0
+        },
+        "PortScan": {
+          "precision": 0.9992729916394039,
+          "recall": 1.0,
+          "f1-score": 0.9996363636363637,
+          "support": 2749.0
+        },
+        "Web Attacks": {
+          "precision": 0.9343891402714932,
+          "recall": 0.9880382775119617,
+          "f1-score": 0.9604651162790697,
+          "support": 418.0
+        },
+        "accuracy": 0.9935653699912255,
+        "macro avg": {
+          "precision": 0.9823230096211597,
+          "recall": 0.9936435653038502,
+          "f1-score": 0.9877919112817146,
+          "support": 13676.0
+        },
+        "weighted avg": {
+          "precision": 0.9937640191349296,
+          "recall": 0.9935653699912255,
+          "f1-score": 0.9936094941341649,
+          "support": 13676.0
+        }
+      }
+    },
+    {
+      "model": "isolation_forest",
+      "task": "Binary Anomaly Detection",
+      "accuracy": 0.3715,
+      "precision_weighted": 0.9393,
+      "recall_weighted": 0.2121,
+      "f1_weighted": 0.346,
+      "false_positive_rate": 0.0498,
+      "detection_latency_ms_per_flow": 0.01581,
+      "total_inference_ms": 216.177,
+      "confusion_matrix": [
+        [
+          2807,
+          147
+        ],
+        [
+          8448,
+          2274
+        ]
+      ],
+      "labels": [
+        "BENIGN",
+        "ANOMALY"
+      ]
+    }
+  ],
+  "global_shap_top": [
+    {
+      "feature": "Destination Port",
+      "mean_abs_shap": 2.334137
+    },
+    {
+      "feature": "Total Length of Fwd Packets",
+      "mean_abs_shap": 0.476978
+    },
+    {
+      "feature": "Flow Bytes/s",
+      "mean_abs_shap": 0.327262
+    },
+    {
+      "feature": "Total Fwd Packets",
+      "mean_abs_shap": 0.279206
+    },
+    {
+      "feature": "Flow IAT Min",
+      "mean_abs_shap": 0.228279
+    },
+    {
+      "feature": "Flow IAT Std",
+      "mean_abs_shap": 0.227479
+    },
+    {
+      "feature": "Bwd Packet Length Mean",
+      "mean_abs_shap": 0.225925
+    },
+    {
+      "feature": "Fwd Packet Length Max",
+      "mean_abs_shap": 0.221739
+    },
+    {
+      "feature": "Flow Duration",
+      "mean_abs_shap": 0.211796
+    },
+    {
+      "feature": "Flow IAT Mean",
+      "mean_abs_shap": 0.206208
+    },
+    {
+      "feature": "Bwd Packet Length Std",
+      "mean_abs_shap": 0.194348
+    },
+    {
+      "feature": "Total Backward Packets",
+      "mean_abs_shap": 0.18504
+    },
+    {
+      "feature": "Flow Packets/s",
+      "mean_abs_shap": 0.183736
+    },
+    {
+      "feature": "PSH Flag Count",
+      "mean_abs_shap": 0.17688
+    },
+    {
+      "feature": "Fwd Packet Length Mean",
+      "mean_abs_shap": 0.162636
+    },
+    {
+      "feature": "Bwd IAT Total",
+      "mean_abs_shap": 0.139728
+    },
+    {
+      "feature": "Average Packet Size",
+      "mean_abs_shap": 0.136774
+    },
+    {
+      "feature": "Fwd Packet Length Min",
+      "mean_abs_shap": 0.132614
+    },
+    {
+      "feature": "Bwd Packet Length Min",
+      "mean_abs_shap": 0.131471
+    },
+    {
+      "feature": "Fwd IAT Total",
+      "mean_abs_shap": 0.12617
+    },
+    {
+      "feature": "Total Length of Bwd Packets",
+      "mean_abs_shap": 0.113229
+    },
+    {
+      "feature": "URG Flag Count",
+      "mean_abs_shap": 0.111337
+    },
+    {
+      "feature": "Fwd Packet Length Std",
+      "mean_abs_shap": 0.110418
+    },
+    {
+      "feature": "Fwd IAT Mean",
+      "mean_abs_shap": 0.089798
+    },
+    {
+      "feature": "Flow IAT Max",
+      "mean_abs_shap": 0.087899
+    },
+    {
+      "feature": "ACK Flag Count",
+      "mean_abs_shap": 0.086668
+    },
+    {
+      "feature": "Bwd IAT Mean",
+      "mean_abs_shap": 0.06945
+    },
+    {
+      "feature": "FIN Flag Count",
+      "mean_abs_shap": 0.04145
+    },
+    {
+      "feature": "Bwd Packet Length Max",
+      "mean_abs_shap": 0.039287
+    },
+    {
+      "feature": "Down/Up Ratio",
+      "mean_abs_shap": 0.023927
+    },
+    {
+      "feature": "SYN Flag Count",
+      "mean_abs_shap": 0.016573
+    },
+    {
+      "feature": "RST Flag Count",
+      "mean_abs_shap": 0.0
+    }
+  ]
+}

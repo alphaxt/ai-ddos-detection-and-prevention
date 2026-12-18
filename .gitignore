@@ -1,0 +1,17 @@
+.venv/
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+data/raw/*.csv
+data/raw/*.part
+data/raw/*.zip
+data/processed/*
+!data/processed/.gitkeep
+data/pcaps/uploaded_*
+database/*.db
+models/*.joblib
+models/*.json
+.DS_Store
+AI ddos security system.docx
+
